@@ -3,7 +3,8 @@ public class pattern{
     public static void main(String[] args) {
         Scanner sc =new Scanner (System.in);
         //int n = sc.nextInt();
-       /* int sum =0; 
+        /* 
+        int sum =0; 
          int n = 5;
          for(int i=0; i<n; i++){    
             sum = sum + 2*i;
@@ -12,20 +13,20 @@ public class pattern{
         */
     
          
-        /*
-        for(int i=0; i<n; i++) {
-         for(int j=0; j<i; j++){
+        /* 
+          for(int i=0; i<n; i++) {
+          for(int j=0; j<i; j++){
            System.out.print(i);    
             }    
            System.out.print(i)
-         */
+        */
 
  
           /* 
-          System.out.println("table of 10");
+            System.out.println("table of 10");
             int  n = 6;
-          for(int i = 1; i <= 10; i++) {
-          System.out.printf("%d X %d = %d%n", n, i, n*i);
+            for(int i = 1; i <= 10; i++) {
+            System.out.printf("%d X %d = %d%n", n, i, n*i);
            }
            */
 
@@ -33,43 +34,37 @@ public class pattern{
                /* 
                int n =10;
                for(int i=1; i<=10; i++){
-               // System.out.println(i*n);
-                System.out.printf(" %d x %d = %d%n" ,n,i,n*i);
+               System.out.println(i*n);
+               System.out.printf(" %d x %d = %d%n" ,n,i,n*i);
                }
-               
-              
               */
-              /* 
+
+               /* 
                 int  n = 3;
                 for(int i = 1; i<=n; i++){
                     System.out.println("*");
-                    /* 
-                 /* 
                 for(int j= 1 ; j<=5; j++){
                     System.out.println("*");
-
-                }
-                
-
-            }
-                         */         
+                    }
+                   }
+                */
+         
+                 
               /*  
               int n = 4;
               int m = 5;
               for( int i=1; i<=n; i++){
-                for(int j=1; j<=m; j++){
-                    if(i==1 || j==1 || i==n || j==m){
-                        System.out.print("*");
-                      }
-                      else{
-                        System.out.print(" ");
-                      }
-
-                    }
-                    System.out.println();
-
-                    }
-                    */
+               for(int j=1; j<=m; j++){
+              if(i==1 || j==1 || i==n || j==m){
+               System.out.print("*");
+              }
+             else{
+               System.out.print(" ");
+              }
+            }
+            System.out.println();
+            }
+              */
                     
          /*            
          int n = 4;
